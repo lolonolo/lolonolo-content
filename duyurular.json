@@ -3,6 +3,17 @@
   "guncelleme_tarihi": "2026-12-02",
   "duyurular": [
     {
+      "id": "panel-20261202-takvim-guncellendi",
+      "baslik": "Sınav Takvimi Güncellendi 📅",
+      "icerik": "Uygulamadaki Sınav Takvimi okulların resmi takvimleriyle yenilendi. AUZEF, Anadolu AÖF, ATA AÖF ve ANKUZEF'in final, bütünleme, kayıt ve üç ders sınavı tarihleri bahara kadar hazır. Okulunu seç, sınavdan 3 gün önce hatırlatma gelsin.",
+      "kategori": "SINAV",
+      "tarih": "2026-12-02",
+      "baslangic": "",
+      "bitis": "2026-12-16",
+      "hedef": "",
+      "bolum": ""
+    },
+    {
       "id": "panel-20261202-final-tercih",
       "baslik": "Final Sınav Merkezi Tercihleri Bu Hafta Bitiyor",
       "icerik": "Anadolu AÖF 6 Aralık, ANKUZEF 7 Aralık (saat 23.59), ATA AÖF 8 Aralık (saat 23.59). AUZEF'te tercih 29 Kasım'da sona erdi. Tüm tarihler uygulamadaki Sınav Takvimi'nde.",
