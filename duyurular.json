@@ -1,5 +1,17 @@
 {
   "sema_versiyonu": 1,
   "guncelleme_tarihi": "2026-12-02",
-  "duyurular": []
+  "duyurular": [
+    {
+      "id": "panel-20261202-final-tercih",
+      "baslik": "Final Sınav Merkezi Tercihleri Bu Hafta Bitiyor",
+      "icerik": "Anadolu AÖF 6 Aralık, ANKUZEF 7 Aralık (saat 23.59), ATA AÖF 8 Aralık (saat 23.59). AUZEF'te tercih 29 Kasım'da sona erdi. Tüm tarihler uygulamadaki Sınav Takvimi'nde.",
+      "kategori": "SINAV",
+      "tarih": "2026-12-02",
+      "baslangic": "",
+      "bitis": "2026-12-08",
+      "hedef": "web:https://lolonolo.com/akademik-takvim/",
+      "bolum": ""
+    }
+  ]
 }
