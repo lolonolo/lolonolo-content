@@ -1,6 +1,6 @@
 {
   "sema_versiyonu": 1,
-  "guncelleme_tarihi": "2026-11-28",
+  "guncelleme_tarihi": "2026-12-02",
   "duyurular": [
     {
       "id": "panel-1795898807851",
@@ -25,94 +25,6 @@
       "bolum": ""
     },
     {
-      "id": "panel-1794483273524",
-      "baslik": "ANKUZEF",
-      "icerik": "Ana ekran menusunda Ankuzef yoksa uygulamayı güncelle",
-      "kategori": "DUYURU",
-      "tarih": "2026-11-12",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://play.google.com/store/apps/details?id=com.lolonolo.ogrenmeyonetimsistemi&hl=tr",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1794246185398",
-      "baslik": "ANKUZEF",
-      "icerik": "uygulama Güncellendi Ankuzef eklendi.",
-      "kategori": "DUYURU",
-      "tarih": "2026-11-09",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1793992856670",
-      "baslik": "Auzef Vize Giriş Belgeleri Yayımlandı",
-      "icerik": "Sınav giriş belgenizi http://auzefsinav.istanbul.edu.tr adresinden giriş yaparak alabilirsiniz.",
-      "kategori": "DUYURU",
-      "tarih": "2026-11-06",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1791631155547",
-      "baslik": "Sınavsız 2.Üniversite",
-      "icerik": "Auzef sınavsız 2. üniversite son başvuru tarihi 12 Ekim son gün",
-      "kategori": "DUYURU",
-      "tarih": "2026-10-10",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/ikinci-universite/",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1791187265590",
-      "baslik": "Anadolu AÖF: Ders seçimi başladı",
-      "icerik": "Kayıt yenileme ve sınav merkezi tercihi için son gün 19 Ekim.",
-      "kategori": "DUYURU",
-      "tarih": "2026-10-05",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/anadolu-aof-akademik-takvim/",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1791187207748",
-      "baslik": "Ata AÖF: Mazeretli kayıt açık",
-      "icerik": "Ders kaydını kaçırdıysan 11 Ekim'e kadar son şansın. Tüm tarihler takvimde.",
-      "kategori": "DUYURU",
-      "tarih": "2026-10-05",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/ataturk-aof-akademik-takvim/",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1790843941877",
-      "baslik": "ANKUZEF",
-      "icerik": "Menuye ANKUZEF eklendi.",
-      "kategori": "DUYURU",
-      "tarih": "2026-10-01",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/ankuzef/",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1789974920156",
-      "baslik": "AUZEF Yeni Kayıt Muafiyet",
-      "icerik": "AUZEF Yeni Kayıt Muafiyet Kılavuzu Yayımlandı (2026-2027): Başvuru Tarihleri ve Kimler Başvurmalı?",
-      "kategori": "DUYURU",
-      "tarih": "2026-09-21",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/2026/09/21/auzef-yeni-kayit-muafiyet-kilavuzu-2026-2027/",
-      "bolum": ""
-    },
-    {
       "id": "panel-1789909202334",
       "baslik": "Tüm çıkmış Soru Videoları",
       "icerik": "Tüm çıkmış Soru Videoları",
@@ -124,99 +36,11 @@
       "bolum": ""
     },
     {
-      "id": "panel-1789640945853",
-      "baslik": "Üyelikle pdf indirin",
-      "icerik": "Çıkmış sorualrı indir.",
-      "kategori": "DUYURU",
-      "tarih": "2026-09-17",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://pdf.lolonolo.com/",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1788454688723",
-      "baslik": "Uygulamayı Güncelle",
-      "icerik": "Uygulamayı Güncelle\n03.09.2926",
-      "kategori": "ACIL",
-      "tarih": "2026-09-03",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://apps.apple.com/tr/app/ogrenme-yonetim-sistemi/id1597012503",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1788012974065",
-      "baslik": "Kullanıcı Giriş Sorunu",
-      "icerik": "Uygulamayı Güncelleyin",
-      "kategori": "DUYURU",
-      "tarih": "2026-08-29",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1788012692353",
-      "baslik": "Kullanıcı Giriş Sorunu",
-      "icerik": "Kullanıcı Giriş sorunu yaşıyorsanız lütfen uygulamayı güncelleyin.\nÜugulama girişi değişti.",
-      "kategori": "DUYURU",
-      "tarih": "2026-08-29",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1787946839844",
-      "baslik": "Mezuniyete Üç Ders Sınavı giriş belgeleri yayınlandı!",
-      "icerik": "Mezuniyete Üç Ders Sınavı giriş belgeleri yayınlandı!",
-      "kategori": "DUYURU",
-      "tarih": "2026-08-28",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://lolonolo.com/2026/08/08/auzef-uc-ders-sinavi-2026/",
-      "bolum": ""
-    },
-    {
       "id": "panel-1787518126272",
       "baslik": "Çıkmış Soruları İndir",
       "icerik": "Premium üyelerimize müjde\npdf.lolonolo.com",
       "kategori": "DUYURU",
       "tarih": "2026-08-23",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://pdf.lolonolo.com",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1787172795984",
-      "baslik": "güncelelme denemesi",
-      "icerik": "deneme bilirimi\nhttps://pdf.lolonolo.com",
-      "kategori": "DUYURU",
-      "tarih": "2026-08-19",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://pdf.lolonolo.com",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1787169854873",
-      "baslik": "duyuru 1",
-      "icerik": "Auzef Çıkmış Sorular\nhttps://lolonolo.com\nAUZEF Açık ve Uzaktan Öğretim – Anadolu Aöf – Ata Aöf gibi açık ve uzaktan eğtim fakültelerini çıkmış sorular – Lolonolo Deneme Sınavları.\nSegem Uygulama\nSegem Uygulama · Segem Uygulama. 27 Haziran 2026 ...\nAnadolu AÖF\nTüm dersler hazırlanıyor. Önce ortak dersler, ardından tüm ...\nÇocuk Gelişimi Lisans\nBu bölüm, çocukların fiziksel, bilişsel, duygusal ve sosyal ...\nAuzef\nDers çalışmak için, ilgili okulun kendi resmi kitabının ...\nTıbbi Dokümantasyon Ve ...\nLOLONOLO Ana Sayfa » Auzef » Tıbbi Dokümantasyon Ve ...\nPerakendeciliğe Giriş\nLOLONOLO Ana Sayfa » Auzef » Perakendeciliğe Giriş ...\nlolonolo.com alanından daha fazla sonuç »\nLOLONOLO - Öğrenme Yönetim Sistemi\n\nGoogle Play\nhttps://play.google.com › store › apps › developer › id=...\nGoogle Play'de LOLONOLO - Öğrenme Yönetim Sistemi Android Uygulamaları ... LOLONOLO - Öğrenme Yönetim Sistemi. Ekran görüntüsü resmi. Küçük resim. Öğrenme ...\nDiğer sorular https://pdf.lolonolo.com",
-      "kategori": "ICERIK",
-      "tarih": "2026-08-19",
-      "baslangic": "",
-      "bitis": "",
-      "hedef": "web:https://pdf.lolonolo.com",
-      "bolum": ""
-    },
-    {
-      "id": "panel-1787168739990",
-      "baslik": "pdf",
-      "icerik": "Auzef Çıkmış Sorular\nhttps://lolonolo.com\nAUZEF Açık ve Uzaktan Öğretim – Anadolu Aöf – Ata Aöf gibi açık ve uzaktan eğtim fakültelerini çıkmış sorular – Lolonolo Deneme Sınavları.\nSegem Uygulama\nSegem Uygulama · Segem Uygulama. 27 Haziran 2026 ...\nAnadolu AÖF\nTüm dersler hazırlanıyor. Önce ortak dersler, ardından tüm ...\nÇocuk Gelişimi Lisans\nBu bölüm, çocukların fiziksel, bilişsel, duygusal ve sosyal ...\nAuzef\nDers çalışmak için, ilgili okulun kendi resmi kitabının ...\nTıbbi Dokümantasyon Ve ...\nLOLONOLO Ana Sayfa » Auzef » Tıbbi Dokümantasyon Ve ...\nPerakendeciliğe Giriş\nLOLONOLO Ana Sayfa » Auzef » Perakendeciliğe Giriş ...\nlolonolo.com alanından daha fazla sonuç »\nLOLONOLO - Öğrenme Yönetim Sistemi\n\nGoogle Play\nhttps://play.google.com › store › apps › developer › id=...\nGoogle Play'de LOLONOLO - Öğrenme Yönetim Sistemi Android Uygulamaları ... LOLONOLO - Öğrenme Yönetim Sistemi. Ekran görüntüsü resmi. Küçük resim. Öğrenme ...\nDiğer sorular",
-      "kategori": "ICERIK",
-      "tarih": "2026-08-19",
       "baslangic": "",
       "bitis": "",
       "hedef": "web:https://pdf.lolonolo.com",
